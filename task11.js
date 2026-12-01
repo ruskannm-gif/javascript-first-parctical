@@ -1,10 +1,11 @@
-var x=10;
-var y=20;
+let firstNumber =50;
+let secondNumber=100;
 
-var z=y;
+let container = firstNumber;
 
-var x=y;
+firstNumber= secondNumber;
 
+secondNumber =container;
 
-console.log(x);
-console.log(y);
+console.log("firstNumber is:",firstNumber);
+console.log("secendNumber is:",secondNumber);

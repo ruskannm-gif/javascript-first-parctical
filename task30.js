@@ -4,7 +4,7 @@ const studentAge = 22;
 const courseName = "Full Stack Development";
 
 // Course Payment
-const courseFee = 50000;
+const courseFee = 95000;
 const discountPercentage = 10;
 
 // Registration Status
